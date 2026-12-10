@@ -1,0 +1,23 @@
+Make a QR code on your phone, with no network call and nothing to sign in to.
+
+Seven kinds: a link, plain text, a wifi network, a phone number, an SMS, an email, and a contact card. Fill in a short form and the code is drawn as you type. Save it as a PNG or share it straight to another app.
+
+The wifi one is the one most people want. Put in the network name, the password and the security type, and anyone who scans the code joins without typing anything.
+
+HOW MUCH CAN BE DAMAGED
+
+You can choose how much error correction the code carries, from 7 to 30 percent. More correction survives a scuff or a fold but makes a denser code, which needs to be printed bigger. The app tells you which version and size you ended up with.
+
+WHAT IT ASKS FOR
+
+Nothing. No runtime permissions, no network code anywhere in the app. The QR encoder is written into the app itself rather than calling a service, which is why it works with no signal at all.
+
+No account, no ads, no analytics.
+
+WHAT IT WILL NOT DO
+
+It does not scan codes, only makes them.
+
+OPEN SOURCE
+
+MIT licensed. The source is on GitHub, including the self test that generates codes at every size and error correction level and checks that real decoders read them back.

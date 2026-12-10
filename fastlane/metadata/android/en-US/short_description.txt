@@ -1,0 +1,1 @@
+Make a QR code for wifi, a link or a contact. Entirely offline.
