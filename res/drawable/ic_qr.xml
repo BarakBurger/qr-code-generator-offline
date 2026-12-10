@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A QR code reduced to what makes one recognisable: three finder squares and
+     a scatter of data modules. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M1,1h8v8h-8z M3,3h4v4h-4z M4,4h2v2h-2z
+                          M15,1h8v8h-8z M17,3h4v4h-4z M18,4h2v2h-2z
+                          M1,15h8v8h-8z M3,17h4v4h-4z M4,18h2v2h-2z
+                          M11,1h2v2h-2z M11,5h2v2h-2z M11,9h2v2h-2z
+                          M1,11h2v2h-2z M5,11h2v2h-2z M9,11h2v2h-2z
+                          M15,11h2v2h-2z M19,11h2v2h-2z
+                          M12,13h3v3h-3z M17,14h3v3h-3z M20,18h3v3h-3z
+                          M12,18h3v3h-3z M16,19h2v2h-2z" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The window chrome only. Every view is built in code from Design.java. -->
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F5F6F9</item>
+        <item name="android:colorAccent">#9A3412</item>
+        <item name="android:statusBarColor">#F5F6F9</item>
+        <item name="android:navigationBarColor">#F5F6F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
